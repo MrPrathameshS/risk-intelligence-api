@@ -1,0 +1,5 @@
+outs:
+- md5: 9f3006015e453aa1493ea1e86f70fb29
+  size: 13056
+  hash: md5
+  path: market_data.csv
